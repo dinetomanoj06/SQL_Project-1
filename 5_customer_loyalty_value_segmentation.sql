@@ -15,4 +15,5 @@ Your query should extract:
 */
 
 SELECT *
-FROM customer_flight_activity;
+FROM customer_flight_activity
+LIMIT 10;
