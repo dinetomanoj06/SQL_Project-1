@@ -198,7 +198,7 @@ Identify customers with significant flight activity and examine their loyalty po
 ## Project Structure
 
 ```
-Airline-Loyalty-Program-Analysis/
+Analysis-of-Airline-Customers-Loyalty-History/
 │
 ├── SQL_Queries/
 │   ├── Query_1_Cancellation_Analysis.sql
@@ -211,8 +211,7 @@ Airline-Loyalty-Program-Analysis/
 │   ├── Customer_Loyalty_History.csv
 │   └── Customer_Flight_Activity.csv
 │
-├── README.md
-└── .gitignore
+└── README.md
 ```
 ## Conclusion
 This project demonstrates the use of SQL for customer analytics, flight activity analysis, trend identification, and loyalty program evaluation.
